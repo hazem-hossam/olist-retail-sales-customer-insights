@@ -1,6 +1,6 @@
 # Olist Retail Sales & Customer Insights
 
-![Olist Executive Sales & Operations Dashboard](images/dashboard_v2_page1_executive.png)
+![Olist Executive Sales & Operations Dashboard](dashboard_v2_page1_executive.png)
 
 End-to-end retail data cleaning, Star Schema modeling, and executive dashboard project built on the **Brazilian E-Commerce Public Dataset by Olist** (Kaggle). The project focuses on order-level GMV performance, fulfillment SLA reliability, category revenue drivers, and geographic concentration.
 
